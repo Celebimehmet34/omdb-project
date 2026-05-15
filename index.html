@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Movie Search</h1>
+            <form id="search-form">
+                <input type="text" id="search-input" placeholder="Enter a movie name..." required autocomplete="off">
+                <button type="submit">Search</button>
+            </form>
+            <div id="filter-section" class="hidden">
+                <div class="filter-controls">
+                    <div class="control-group">
+                        <label for="year-filter">Year:</label>
+                        <input type="number" id="year-filter" placeholder="e.g. 2023" min="1900" max="2100">
+                    </div>
+                    <div class="control-group">
+                        <label for="sort-select">Sort By:</label>
+                        <select id="sort-select">
+                            <option value="year-desc">Year: Newest to Oldest</option>
+                            <option value="year-asc">Year: Oldest to Newest</option>
+                            <option value="name-asc">Name: A to Z</option>
+                            <option value="name-desc">Name: Z to A</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div id="loading" class="hidden">Searching...</div>
+            <div id="error-message" class="hidden"></div>
+            <div id="movie-grid" class="hidden">
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
